@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.7.0 - 2026-12-24
+
+### Geändert
+- **Info Center 3**: Das Widget wird im Info Center ab 3.0 isoliert dargestellt (Shadow DOM) und bringt sein Stylesheet selbst mit. Klicks werden auch im Shadow DOM erkannt. Mit info_center 2.x bleibt alles wie bisher.
+- Tabs mit gleichmäßigem Abstand zwischen Symbol und Text.
+
 ## 3.6.1 - 2026-10-11
 
 ### Hinzugefügt

@@ -26,6 +26,7 @@ writeassist_fields_demo_combined_hint = Beide Klassen gleichzeitig - das Feld be
 writeassist_fields_demo_maxlength_hint = Ein vorhandenes maxlength-Attribut wird beachtet: das Ergebnis wird bei Bedarf automatisch gekürzt, mit einem sichtbaren Hinweis statt stillem Datenverlust.
 
 # Widget
+writeassist_widget_description = Übersetzen, Texte verbessern und erzeugen
 writeassist_widget_title = Schreibhilfe
 writeassist_tab_translate = Übersetzen
 writeassist_tab_improve = Verbessern

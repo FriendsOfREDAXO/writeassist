@@ -26,6 +26,7 @@ writeassist_fields_demo_combined_hint = Beide klassen tegelijk - het veld krijgt
 writeassist_fields_demo_maxlength_hint = Een bestaand maxlength-attribuut wordt gerespecteerd: het resultaat wordt indien nodig automatisch ingekort, met een zichtbare melding in plaats van stil dataverlies.
 
 # Widget
+writeassist_widget_description = Teksten vertalen, verbeteren en genereren
 writeassist_widget_title = Schrijfhulp
 writeassist_tab_translate = Vertalen
 writeassist_tab_improve = Verbeteren

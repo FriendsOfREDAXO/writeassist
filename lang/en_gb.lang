@@ -26,6 +26,7 @@ writeassist_fields_demo_combined_hint = Both classes at once - the field gets tw
 writeassist_fields_demo_maxlength_hint = An existing maxlength attribute is respected: the result is automatically truncated if needed, with a visible notice instead of silent data loss.
 
 # Widget
+writeassist_widget_description = Translate, improve and generate texts
 writeassist_widget_title = Writing Assistant
 writeassist_tab_translate = Translate
 writeassist_tab_improve = Improve

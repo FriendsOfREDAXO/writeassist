@@ -24,11 +24,31 @@ class WriteAssistWidget extends \KLXM\InfoCenter\AbstractWidget
 {
     protected bool $supportsLazyLoading = false;
 
+    /** info_center ab 3.0: im Shadow DOM, Stil über getStylesheets() (ältere Versionen ignorieren das) */
+    protected bool $isolated = true;
+    protected string $icon = 'spark';
+    protected string $description = '';
+
     public function __construct()
     {
         parent::__construct();
-        $this->title = '🪶 ' . rex_i18n::msg('writeassist_widget_title');
+        $v3 = class_exists(\KLXM\InfoCenter\Ui::class);
+        $this->title = ($v3 ? '' : '🪶 ') . rex_i18n::msg('writeassist_widget_title');
+        $this->description = rex_i18n::msg('writeassist_widget_description');
         $this->priority = 15;
+    }
+
+    /**
+     * @return list<string>
+     */
+    public function getStylesheets(): array
+    {
+        if (!class_exists(\KLXM\InfoCenter\Ui::class)) {
+            return [];
+        }
+        $addon = rex_addon::get('writeassist');
+
+        return [$addon->getAssetsUrl('css/writeassist.css') . '?v=' . (int) @filemtime($addon->getAssetsPath('css/writeassist.css'))];
     }
 
     public function render(): string
