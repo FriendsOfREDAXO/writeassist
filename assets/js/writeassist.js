@@ -18,7 +18,13 @@
         initEventDelegation: function() {
             const self = this;
             
-            document.addEventListener('click', function(e) {
+            document.addEventListener('click', function(event) {
+                // Im Shadow DOM (info_center ab 3.0) ist e.target nur der Host – das eigentliche Ziel liefert composedPath()
+                const origin = event.composedPath ? event.composedPath()[0] : event.target;
+                if (!(origin instanceof Element)) {
+                    return;
+                }
+                const e = { target: origin, preventDefault: () => event.preventDefault() };
                 // Tab switching
                 if (e.target.matches('.writeassist-tab')) {
                     const widget = e.target.closest('.writeassist-widget');
